@@ -1,0 +1,89 @@
+body{
+    background: #D1CCC7;
+    background: linear-gradient(90deg,rgba(209, 204, 199, 1) 0%, rgba(235, 235, 209, 1) 50%, rgba(209, 204, 199, 1) 100%);
+    font-family: Arial, sans-serif;
+}
+
+
+.product-card1, .product-card2, .product-card3, .product-card4, .product-card5, .product-card6 {
+     border: 1px solid #b69f9f;
+     padding: 16px;
+     margin: 16px;
+     background-color: #f9f9f9;
+     border-radius: 8px;
+     text-align: center;
+     margin-left: 500px;
+     margin-right: 500px;
+    
+
+ }
+
+ .product-card1 img{
+    border-radius: 8px;
+    width: 400px;
+    height: 400px;
+ }
+    
+ .product-card2 img{
+    border-radius: 8px;
+    width: 400px;
+    height: 400px;
+ }
+ 
+.product-card3 img {
+    border-radius: 8px;
+    width: 400px;
+    height: 300px;
+}
+.product-card4 img{
+    border-radius: 8px;
+    width: 400px;
+    height: 300px;
+}
+.product-card5 img{
+    border-radius: 8px;
+    width: 400px;
+    height: 300px;
+}
+.product-card6 img{
+    border-radius: 8px;
+    width: 400px;
+    height: 300px;
+}
+
+p{
+    font-size: 30px;
+    color: #000000;
+    
+}
+button{
+    background: linear-gradient(to right,green, rgb(9, 59, 9));
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+h1{
+    text-align: center;
+    font-size: 50px;
+    color:white;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background: linear-gradient(to right, green, rgb(9, 59, 9) );
+    margin-left: 500px;
+    margin-right: 500px;
+
+}
+
+footer{
+    text-align: center;
+    padding: 20px;
+    background: linear-gradient(to right, green, rgb(9, 59, 9) );
+    margin-top: 20px;
+    font-size: 14px;
+    color: #ffffff;
+    margin-left: 500px;
+    margin-right: 500px;
+}
